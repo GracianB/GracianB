@@ -4,11 +4,11 @@
 
 <h1 align="center">Gracián Baena</h1>
 
-<h3 align="center">Customer Success · Customer Operations · Data · Automation · Creative Technology</h3>
+<h3 align="center">Customer Success &amp; RevOps Strategist | Data × AI × Automation</h3>
 
 <p align="center"><strong>I connect human problems with useful systems, and I build things that people can actually explore.</strong></p>
 
-<p align="center"><em>Murcia, Spain · Remote &amp; international collaboration · Spanish / English / Italian</em></p>
+<p align="center"><em>Murcia, Spain · Remote &amp; international collaboration · Spanish (native) · English C1 · Italian C1 · Portuguese &amp; French (basic)</em></p>
 
 <p align="center"><a href="https://gracianb.github.io/GracianB/"><strong>Enter my universe ↗</strong></a> &nbsp;·&nbsp; <a href="https://gracianb.github.io/professional-deck/"><strong>Explore professional work ↗</strong></a> &nbsp;·&nbsp; <a href="https://gracianb.github.io/GracianB/apply.html?track=professional&amp;focus=customer-success"><strong>View my résumé ↗</strong></a></p>
 
@@ -31,7 +31,7 @@ Each universe is designed to stand on its own. Together, they explain how I appr
 
 ## Professional universe · making complexity useful
 
-I bring **16+ years across customer-facing work, teams and operations**, including international SaaS and customer service environments. I am interested in the friction between what a business intends to do, what its customers experience and what its people can actually deliver.
+I bring **16+ years across customer-facing work, teams and operations**, including three years managing up to 80 international B2B SaaS accounts at Minderest and building the Customer Success, support and data function at Bodytone (Zendesk, Power BI, HubSpot, SQL, Python). I am interested in the friction between what a business intends to do, what its customers experience and what its people can actually deliver.
 
 My work connects customer relationships and enablement with process design, knowledge, operational data, automation and collaboration with technical and product teams.
 

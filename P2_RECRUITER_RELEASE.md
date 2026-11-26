@@ -18,7 +18,7 @@ P2 adds **three narrowly defined deliverables**:
 | Professional focus | Public primary evidence | Secondary proof | Disclosure |
 |---|---|---|---|
 | Customer Success | [Bodytone Support OS case](https://gracianb.github.io/professional-deck/proyecto-bodytone.html) | [Bodytone Help Center](https://bodytonehelp.zendesk.com/hc/es) | The Help Center and case are public; this is not a published metric audit |
-| RevOps | [Professional Deck](https://gracianb.github.io/professional-deck/) | [Systems Lab](https://gracianb.github.io/systems-lab/) | RevOps Studio is in development; there is no public demo claimed |
+| RevOps | [Professional Deck](https://gracianb.github.io/professional-deck/) | [Systems Lab](https://gracianb.github.io/systems-lab/) | RevOps Studio has a public demo with sample data (revops-studio/demo.html); not a production customer system |
 | Data & Automation | [Bodytone Support OS case](https://gracianb.github.io/professional-deck/proyecto-bodytone.html) | [Systems Lab](https://gracianb.github.io/systems-lab/) | Private/local apps are not advertised as live public products |
 
 No credential, employment metric, degree, company claim or CV text is changed as part of this release. The 12 PDF assets are byte-for-byte untouched. The three university/world entrances and Cabin Crew/Yoga application paths remain intact.

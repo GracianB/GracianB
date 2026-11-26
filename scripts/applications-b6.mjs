@@ -22,8 +22,9 @@ assert.equal((html.match(/data-brief-track="/g)||[]).length,5,
 for(const symbol of ["data-brief-cv","data-brief-letter","data-brief-proof","data-brief-print","data-brief-url"]) {
   assert.ok(html.includes(symbol),"P3 candidate brief output missing: "+symbol);
 }
-assert.ok(html.includes("RevOps Studio sigue en desarrollo y no dispone de demo pública"),
-  "P3 brief must explicitly disclose that RevOps lacks a public demo");
+assert.ok(html.includes("RevOps Studio tiene una demo pública con datos de ejemplo"),
+  "P3 brief must label the RevOps demo as sample data");
+assert.ok(html.includes("https://gracianb.github.io/revops-studio/demo.html"),"RevOps sample-data demo link missing");
 assert.ok(html.includes('data-b6-copy-link'),"Shareable application copy action missing");
 for(const focus of focuses) {
  assert.ok(html.includes('data-b6-focus="' + focus + '"'),"Missing focus choice: " + focus);
@@ -116,8 +117,8 @@ try{
      assert.equal(noOverflow, true, "P2 role proof overflow " + width + "/" + focusLang + "/" + focus);
      if (focus === "revops") {
        assert.match(await page.locator('[data-b6-focus-panel="revops"]').innerText(),
-         focusLang === "es" ? /no se presenta como demo pública/ : /not a public demo/,
-         "RevOps public-demo caveat must be explicit");
+         focusLang === "es" ? /demo pública con datos de ejemplo/ : /public demo with sample data/,
+         "RevOps sample-data caveat must be explicit");
      }
    }
    await page.goto(ROOT+"apply.html?track=professional&lang=en&focus=revops", {waitUntil:"domcontentloaded"});

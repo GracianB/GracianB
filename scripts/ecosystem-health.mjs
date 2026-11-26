@@ -26,7 +26,7 @@ for (const slug of ["professional-deck", "yoga-instructor", "systems-lab"]) {
     "Hub is missing its public world link: " + slug);
 }
 assert.equal(githubRepoLinks(hub).some(name => ["aigoritmo", "revops-studio"].includes(name)), false, "Hub must not link to unpublished source repositories");
-assert.doesNotMatch(hub, /<a\b[^>]*href=["']https:\/\/gracianb\.github\.io\/revops-studio\//i, "RevOps must not be linked as a live product");
+assert.doesNotMatch(hub, /<a\b[^>]*href=["']https:\/\/gracianb\.github\.io\/revops-studio\/(?!demo\.html)/i, "RevOps may only be linked as its sample-data demo, not as a live product");
 if (process.argv.includes("--static")) {
   console.log("ECOSYSTEM STATIC PASS: 5 approved public portfolios · 3 hub worlds");
   process.exit(0);
