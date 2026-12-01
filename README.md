@@ -1,83 +1,213 @@
-<p align="center">
-  <a href="https://gracianb.github.io/GracianB/"><img src="./docs/profile-showcase.svg" alt="Gracián Baena — people, operations, software and creative technology" width="100%"></a>
-</p>
+<div align="center">
 
-<h1 align="center">Gracián Baena</h1>
+<a href="https://gracianb.github.io/GracianB/">
+  <img src="./docs/profile-showcase.svg" alt="Gracián Baena — Personal Atlas: Professional systems, mindful practice and creative technology" width="100%">
+</a>
 
-<h3 align="center">Customer Success &amp; RevOps Strategist | Data × AI × Automation</h3>
+# Gracián Baena
 
-<p align="center"><strong>I connect human problems with useful systems, and I build things that people can actually explore.</strong></p>
+### Customer Success · RevOps · Customer Operations · Data × AI × Automation
 
-<p align="center"><em>Murcia, Spain · Remote &amp; international collaboration · Spanish (native) · English C1 · Italian C1 · Portuguese &amp; French (basic)</em></p>
+**I turn complex human and operational problems into systems people can understand, trust and use.**
 
-<p align="center"><a href="https://gracianb.github.io/GracianB/"><strong>Enter my universe ↗</strong></a> &nbsp;·&nbsp; <a href="https://gracianb.github.io/professional-deck/"><strong>Explore Professional Deck ↗</strong></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/gracianbaena/"><strong>LinkedIn ↗</strong></a></p>
+<sub>Murcia, Spain · Remote & international collaboration · Spanish (native) · English C1 · Italian C1 · Portuguese & French (basic)</sub>
+
+<a href="https://gracianb.github.io/GracianB/"><img src="https://img.shields.io/badge/ENTER_THE_PERSONAL_ATLAS-0A1720?style=for-the-badge&logo=githubpages&logoColor=8BDADA" alt="Enter personal atlas"></a>
+<a href="https://gracianb.github.io/professional-deck/"><img src="https://img.shields.io/badge/PROFESSIONAL_DECK-E8EEF2?style=for-the-badge&logo=readme&logoColor=0A1720" alt="Professional deck"></a>
+<a href="https://www.linkedin.com/in/gracianbaena/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+
+<br>
+
+<sub><strong>ONE PERSON</strong> &nbsp;·&nbsp; <strong>THREE CONNECTED WORLDS</strong> &nbsp;·&nbsp; <strong>WORK YOU CAN EXPLORE</strong></sub>
+
+</div>
 
 ---
 
-## One person. Three connected universes.
+## The professional signal
 
-My path has never followed a single straight line. I have worked with customers, led and supported teams, taught movement and wellbeing, and built software experiments. What connects it all is curiosity: understanding people, making systems more useful, and creating things worth exploring.
+> A 16+ year career across customer-facing roles, team leadership and operations—now focused on the space where **people, process, data and technology** meet.
 
-<a href="https://gracianb.github.io/GracianB/#universes"><img src="./docs/three-worlds.svg" width="100%" alt="Three connected universes: Professional, Yoga Instructor and Systems Lab"></a>
+At Minderest (2021–2024), I managed up to **80 international B2B SaaS accounts** and helped build customer success, support and operational practices. Today, my work connects relationship management with process design, knowledge architecture, reporting, automation and practical collaboration with technical teams.
 
-| 01 · PROFESSIONAL | 02 · YOGA INSTRUCTOR | 03 · SYSTEMS LAB |
+<table>
+<tr>
+<td width="50%">
+
+### What I bring
+
+- Customer Success & account strategy
+- Customer Operations & process improvement
+- Knowledge, enablement & service quality
+- Cross-functional coordination
+- Operational data & reporting
+- Automation & applied AI
+- Human-centered systems thinking
+
+</td>
+<td width="50%">
+
+### How I work
+
+```text
+LISTEN
+  ↓
+UNDERSTAND THE OPERATION
+  ↓
+READ THE EVIDENCE
+  ↓
+DESIGN THE SYSTEM
+  ↓
+SUPPORT ADOPTION
+  ↓
+MEASURE · LEARN · IMPROVE
+```
+
+</td>
+</tr>
+</table>
+
+---
+
+## One curiosity. Three worlds.
+
+<a href="https://gracianb.github.io/GracianB/#universes">
+  <img src="./docs/three-worlds.svg" width="100%" alt="The Professional, Yoga Instructor and Systems Lab universes">
+</a>
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+
+### 01 · Professional
+
+**PEOPLE → PROCESS → OPERATIONS**
+
+Customer Success, Customer Operations, RevOps, data and applied technology—connected through evidence-led work.
+
+<a href="https://gracianb.github.io/professional-deck/"><strong>Explore the deck →</strong></a>
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 02 · Yoga
+
+**PRESENCE → MOVEMENT → TEACHING**
+
+Breath, mindful movement and adaptable practice, shaped around the people in the room.
+
+<a href="https://gracianb.github.io/yoga-instructor/"><strong>Enter the practice →</strong></a>
+
+</td>
+<td width="33%" valign="top" align="center">
+
+### 03 · Systems Lab
+
+**CURIOSITY → CODE → EXPERIENCES**
+
+Interactive software, decision systems, creative computing and experiments made tangible.
+
+<a href="https://gracianb.github.io/systems-lab/"><strong>Open the lab →</strong></a>
+
+</td>
+</tr>
+</table>
+
+---
+
+## Proof, not decoration
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### <a href="https://gracianb.github.io/professional-deck/">Professional Deck</a>
+
+A complete interactive portfolio covering experience, principles, public cases and the decisions behind the work.
+
+**Best for:** Customer Success, Operations, RevOps and process roles
+
+<a href="https://gracianb.github.io/professional-deck/"><strong>Inspect the experience ↗</strong></a>
+
+</td>
+<td width="50%" valign="top">
+
+### <a href="https://gracianb.github.io/professional-deck/proyecto-bodytone.html">Bodytone Support OS</a>
+
+An evidence-led look at service operations across Zendesk, support knowledge, workflows, routing and team enablement.
+
+**Best for:** Real operational context and process design
+
+<a href="https://gracianb.github.io/professional-deck/proyecto-bodytone.html"><strong>Explore the case ↗</strong></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### <a href="https://gracianb.github.io/revops-studio/demo.html">RevOps Studio</a>
+
+A transparent sample-data demonstration of validation, decision rules, scenario comparison and explainable workflows.
+
+**Boundary:** Fictional data; not a live CRM or autonomous approval system.
+
+<a href="https://gracianb.github.io/revops-studio/demo.html"><strong>Try the demo ↗</strong></a>
+
+</td>
+<td width="50%" valign="top">
+
+### <a href="https://gracianb.github.io/systems-lab/">Systems Lab</a>
+
+A showroom of interactive worlds, local/private AI concepts, operational demos and creative software experiments.
+
+**Principle:** Public work, demos and private experiments remain clearly separated.
+
+<a href="https://gracianb.github.io/systems-lab/"><strong>Enter Systems Lab ↗</strong></a>
+
+</td>
+</tr>
+</table>
+
+> **Evidence before hype.** Published demos are not presented as measured customer outcomes. Private experiments are not presented as public products.
+
+---
+
+## Projects worth opening
+
+| Experience | What it demonstrates | Explore |
 | --- | --- | --- |
-| **People → Processes → Better operations.** | **Presence → Movement → Teaching.** | **Curiosity → Code → Experiences.** |
-| A career in Customer Success, service operations, cross-functional coordination, data and automation. | An independent teaching space around breath, mindful movement and adaptable practice. | Applied AI, interactive software, decision systems and creative technology experiments. |
-| [**Explore Professional Deck ↗**](https://gracianb.github.io/professional-deck/) | [**Enter the Yoga universe ↗**](https://gracianb.github.io/yoga-instructor/) | [**Explore Systems Lab ↗**](https://gracianb.github.io/systems-lab/) |
-
-Each universe is designed to stand on its own. Together, they explain how I approach people, learning, operations and technology.
-
-## Professional universe · making complexity useful
-
-I bring **16+ years across customer-facing work, teams and operations**, including three years managing up to 80 international B2B SaaS accounts at Minderest and building the Customer Success, support and operational practices around that work.
-
-My work connects customer relationships and enablement with process design, knowledge, operational data, automation and collaboration with technical and product teams.
-
-**Explore the evidence:**
-
-| Project | What you can see |
-| --- | --- |
-| [**Bodytone Support OS**](https://gracianb.github.io/professional-deck/proyecto-bodytone.html) | A documented customer-operations case around Zendesk, service workflows, knowledge and team adoption. |
-| [**RevOps Studio**](https://gracianb.github.io/revops-studio/demo.html) | A sample-data demonstration of decision logic, quality checks, tracing and operational reasoning, not a production customer system. |
-| [**Professional Deck**](https://gracianb.github.io/professional-deck/) | My complete interactive story: experience, principles, public cases and decisions you can inspect. |
-
-> **Evidence before hype.** I distinguish professional cases, demos with fictional data and private/local experiments. A published demo is not automatically measured customer impact.
-
-## Yoga universe · teaching with attention
-
-Movement has been another way of working with people: listening, adapting, explaining, making space and helping someone progress at their own pace.
-
-The [**Yoga Instructor portfolio**](https://gracianb.github.io/yoga-instructor/) introduces my teaching experience, class formats and approach to accessible, mindful practice. Yoga teaching is a distinct path, not simply a secondary interest.
-
-## Systems Lab · experimenting in public
-
-The [**Systems Lab**](https://gracianb.github.io/systems-lab/) is where ideas become tangible. Open a project and investigate how it behaves.
-
-| Experience | Explore |
-| --- | --- |
-| **Project OHANA** | [A browser game and simulation laboratory ↗](https://gracianb.github.io/project-ohana/) |
-| **VØRTICE** | [An interactive WebGL audiovisual instrument ↗](https://vortex-gilt-xi.vercel.app/) |
-| **AIGORITMO** | [A showcase of local/private AI experiences ↗](https://gracianb.github.io/systems-lab/#aigoritmo) |
-
-I care about interaction design, performance, accessibility and clear boundaries around what a system does and does not do.
-
-## How I think
-
-**Listen → Understand the operation → Read the evidence → Design the system → Support adoption**
-
-That sequence connects my work in Customer Success, teaching and software. Technology matters, but people need to be able to understand, trust and use what gets built.
-
-## Connect or collaborate
-
-I'm open to conversations about **Customer Success, operations, process improvement, data and applied technology**, as well as thoughtful collaborations across the three universes.
-
-[**Professional application desk**](https://gracianb.github.io/GracianB/apply.html?track=professional&focus=customer-success) · [**English résumé**](./Gracian_Baena_CV_2026_EN.pdf) · [**Spanish CV**](./Gracian_Baena_CV_2026_ES.pdf)
-
-[**LinkedIn**](https://www.linkedin.com/in/gracianbaena/) · [**Email**](mailto:gracianbaenagonzalez@gmail.com) · [**Book a conversation**](https://calendar.app.google/n99psBFktwYyoAWi9)
+| **Project OHANA** | Browser-based worlds, real-time interaction and simulation systems | [Live project ↗](https://gracianb.github.io/project-ohana/) |
+| **VØRTICE** | Generative WebGL, responsive interaction and audiovisual expression | [Launch instrument ↗](https://vortex-gilt-xi.vercel.app/) |
+| **AIGORITMO** | Character-based local/private AI experiences and interface design | [See in Systems Lab ↗](https://gracianb.github.io/systems-lab/#aigoritmo) |
+| **Yoga portfolio** | Accessible, bilingual teaching and practice-led communication | [Visit portfolio ↗](https://gracianb.github.io/yoga-instructor/) |
 
 ---
 
-<p align="center"><strong>People first. Curiosity always. Build what matters.</strong></p>
+## Application desk
 
-<p align="center"><a href="https://gracianb.github.io/GracianB/"><strong>My hub</strong></a> &nbsp;·&nbsp; <a href="https://gracianb.github.io/professional-deck/"><strong>Professional Deck</strong></a> &nbsp;·&nbsp; <a href="https://gracianb.github.io/yoga-instructor/"><strong>Yoga Instructor</strong></a> &nbsp;·&nbsp; <a href="https://gracianb.github.io/systems-lab/"><strong>Systems Lab</strong></a></p>
+Looking for a concise route to the right evidence?
+
+| English | Español |
+| --- | --- |
+| [Resume PDF](./Gracian_Baena_CV_2026_EN.pdf) · [Cover letter](./Gracian_Baena_Cover_Letter_EN.pdf) | [CV PDF](./Gracian_Baena_CV_2026_ES.pdf) · [Carta de presentación](./Gracian_Baena_Carta_Presentacion_ES.pdf) |
+| [Role-specific application](https://gracianb.github.io/GracianB/apply.html?track=professional&focus=customer-success) | [Solicitud por perfil](https://gracianb.github.io/GracianB/apply.html?track=professional&focus=customer-success&lang=es) |
+
+---
+
+<div align="center">
+
+### Let's build better systems—with people in mind.
+
+<a href="mailto:gracianbaenagonzalez@gmail.com"><strong>EMAIL</strong></a>
+&nbsp;·&nbsp;
+<a href="https://www.linkedin.com/in/gracianbaena/"><strong>LINKEDIN</strong></a>
+&nbsp;·&nbsp;
+<a href="https://calendar.app.google/n99psBFktwYyoAWi9"><strong>BOOK A CONVERSATION</strong></a>
+&nbsp;·&nbsp;
+<a href="https://gracianb.github.io/GracianB/"><strong>PERSONAL HUB</strong></a>
+
+<br><br>
+
+<sub><strong>PEOPLE FIRST</strong> &nbsp;·&nbsp; <strong>EVIDENCE OVER HYPE</strong> &nbsp;·&nbsp; <strong>BUILD WHAT MATTERS</strong></sub>
+
+</div>
