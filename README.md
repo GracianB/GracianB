@@ -24,6 +24,20 @@
 
 ---
 
+## Start here
+
+I help SaaS teams improve customer adoption, retention and operational efficiency by combining Customer Success experience with data, automation and applied AI.
+
+| Looking for… | Start with | Evidence |
+| --- | --- | --- |
+| **A senior CS / Customer Operations profile** | [Professional Deck](https://gracianb.github.io/professional-deck/) | [Bodytone Support OS](https://gracianb.github.io/professional-deck/proyecto-bodytone.html) · [CV and applications](https://gracianb.github.io/GracianB/apply.html?track=professional&focus=customer-success) |
+| **A practical RevOps / systems partner** | [RevOps Studio](https://gracianb.github.io/revops-studio/) | [Customer Health Intelligence](https://gracianb.github.io/customer-health-intelligence/) · [sample-data demo](https://gracianb.github.io/revops-studio/demo.html) |
+| **A technical collaborator** | [Systems Lab](https://gracianb.github.io/systems-lab/) | [Project OHANA](https://gracianb.github.io/project-ohana/) · [VØRTICE](https://vortex-gilt-xi.vercel.app/) |
+
+**Available for:** senior Customer Success, Customer Operations, RevOps and adjacent data/automation roles; selected independent systems work. [Contact me](mailto:gracianbaenagonzalez@gmail.com) or [book a conversation](https://calendar.app.google/n99psBFktwYyoAWi9).
+
+---
+
 ## The professional signal
 
 > A 16+ year career across customer-facing roles, team leadership and operations—now focused on the space where **people, process, data and technology** meet.
