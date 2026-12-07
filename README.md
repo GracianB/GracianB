@@ -1,10 +1,10 @@
-<div align="center">
-
+<p align="center">
 <a href="https://gracianb.github.io/GracianB/">
   <img src="./docs/profile-showcase.svg" alt="Gracián Baena — Personal Atlas: Professional systems, mindful practice and creative technology" width="100%">
 </a>
+</p>
 
-# Gracián Baena
+<h1 align="center">Gracián Baena</h1>
 
 ### Customer Success · RevOps · Customer Operations · Data × AI × Automation
 
@@ -12,6 +12,7 @@
 
 <sub>Murcia, Spain · Remote & international collaboration · Spanish (native) · English C1 · Italian C1 · Portuguese & French (basic)</sub>
 
+<p align="center">
 <a href="https://gracianb.github.io/GracianB/"><img src="https://img.shields.io/badge/ENTER_THE_PERSONAL_ATLAS-0A1720?style=for-the-badge&logo=githubpages&logoColor=8BDADA" alt="Enter personal atlas"></a>
 <a href="https://gracianb.github.io/professional-deck/"><img src="https://img.shields.io/badge/PROFESSIONAL_DECK-E8EEF2?style=for-the-badge&logo=readme&logoColor=0A1720" alt="Professional deck"></a>
 <a href="https://www.linkedin.com/in/gracianbaena/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -19,8 +20,7 @@
 <br>
 
 <sub><strong>ONE PERSON</strong> &nbsp;·&nbsp; <strong>THREE CONNECTED WORLDS</strong> &nbsp;·&nbsp; <strong>WORK YOU CAN EXPLORE</strong></sub>
-
-</div>
+</p>
 
 ---
 
@@ -208,7 +208,7 @@ Looking for a concise route to the right evidence?
 
 ---
 
-<div align="center">
+<p align="center">
 
 ### Let's build better systems—with people in mind.
 
@@ -224,4 +224,4 @@ Looking for a concise route to the right evidence?
 
 <sub><strong>PEOPLE FIRST</strong> &nbsp;·&nbsp; <strong>EVIDENCE OVER HYPE</strong> &nbsp;·&nbsp; <strong>BUILD WHAT MATTERS</strong></sub>
 
-</div>
+</p>
