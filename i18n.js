@@ -1,5 +1,6 @@
 window.GB_I18N = {
   es: {
+    audienceEyebrow: "ELIGE TU RUTA", audienceTitle: "Tres puertas. Una misma forma de trabajar.", audienceLead: "Empieza por lo que necesitas comprobar; el resto queda disponible para explorar después.", audienceProTitle: "Busco experiencia profesional", audienceProCopy: "Casos de Customer Success, operaciones, datos y automatización.", audienceProCta: "Abrir Professional Deck ↗", audienceYogaTitle: "Busco una práctica de yoga", audienceYogaCopy: "Clases, sesiones y bienestar con un acompañamiento adaptable.", audienceYogaCta: "Conocer Yoga Instructor ↗", audienceLabTitle: "Quiero explorar sistemas", audienceLabCopy: "Demos, IA aplicada, interfaces y productos que se pueden probar.", audienceLabCta: "Entrar en Systems Lab ↗",
     htmlLang: "es",
     docTitle: "Gracián Baena | Constelación de universos",
     meta: "Gracián Baena · Customer Success & RevOps Strategist | Data × AI × Automation. Experiencia, sistemas y creación tecnológica en un atlas personal.",
@@ -174,6 +175,7 @@ window.GB_I18N = {
     commandDocs: "Documentos",
   },
   en: {
+    audienceEyebrow: "CHOOSE YOUR ROUTE", audienceTitle: "Three doors. One way of working.", audienceLead: "Start with what you need to verify; everything else remains open to explore.", audienceProTitle: "I am looking for professional experience", audienceProCopy: "Customer Success, operations, data and automation case studies.", audienceProCta: "Open Professional Deck ↗", audienceYogaTitle: "I am looking for a yoga practice", audienceYogaCopy: "Classes, sessions and wellbeing with adaptable guidance.", audienceYogaCta: "Visit Yoga Instructor ↗", audienceLabTitle: "I want to explore systems", audienceLabCopy: "Demos, applied AI, interfaces and products you can try.", audienceLabCta: "Enter Systems Lab ↗",
     htmlLang: "en",
     docTitle: "Gracián Baena | Constellation of Worlds",
     meta: "Gracián Baena · Customer Success & RevOps Strategist | Data × AI × Automation. Experience, systems and creative technology in a personal atlas.",
