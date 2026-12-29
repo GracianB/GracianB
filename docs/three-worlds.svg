@@ -2,13 +2,13 @@
 <title id="t">Three worlds, one curiosity</title><desc id="d">Silver structured system nodes, a green botanical lotus, and a blue silicon chip.</desc>
 <rect width="1200" height="290" rx="18" fill="#02070b"/>
 <g transform="translate(7 7)"><rect width="382" height="276" rx="16" fill="#0a171f" stroke="#819ba7" stroke-opacity=".5"/>
-<text x="24" y="39" fill="#b8cbd3" font-family="monospace" font-size="14">01 / PROFESSIONAL</text>
+<text x="24" y="39" fill="#b8cbd3" font-family="JetBrains Mono, monospace" font-size="14">01 / EXPERIENCIA</text>
 <g stroke="#c7cdd0" stroke-width="2" fill="none"><path d="M116 122L191 82L269 127L239 195L151 201Z M116 122L222 149L191 82M222 149L239 195M151 201L222 149" opacity=".63"/>
 <g fill="#1c2a33"><rect x="104" y="109" width="24" height="24" rx="5"/><rect x="179" y="70" width="24" height="24" rx="5"/><rect x="257" y="115" width="24" height="24" rx="5"/><rect x="227" y="183" width="24" height="24" rx="5"/><rect x="139" y="189" width="24" height="24" rx="5"/></g></g><rect x="209" y="136" width="27" height="27" rx="6" fill="#c7cdd0"/>
-<text x="24" y="252" fill="#edf2f2" font-family="Georgia,serif" font-size="26">People · Operations</text></g>
-<g transform="translate(409 7)"><rect width="382" height="276" rx="16" fill="#0b2018" stroke="#91dcb2" stroke-opacity=".5"/><text x="24" y="39" fill="#91dcb2" font-family="monospace" font-size="14">02 / YOGA</text>
+<text x="24" y="252" fill="#edf2f2" font-family="Fraunces, Times New Roman, serif" font-size="26">People · Operations</text></g>
+<g transform="translate(409 7)"><rect width="382" height="276" rx="16" fill="#0b2018" stroke="#91dcb2" stroke-opacity=".5"/><text x="24" y="39" fill="#91dcb2" font-family="JetBrains Mono, monospace" font-size="14">02 / PASIÓN</text>
 <g transform="translate(191 169)" stroke="#91dcb2" stroke-width="2" fill="#91dcb2" fill-opacity=".07"><path d="M0 43C-40 -13 -36 -56 0 -99C36 -56 40 -13 0 43Z"/><path d="M0 43C-72 9 -73 -45 -43 -72C2 -50 26 -8 0 43Z"/><path d="M0 43C72 9 73 -45 43 -72C-2 -50 -26 -8 0 43Z"/><path d="M0 43C-87 45 -103 1 -91 -32C-41 -38 -12 -1 0 43Z"/><path d="M0 43C87 45 103 1 91 -32C41 -38 12 -1 0 43Z"/></g>
-<text x="24" y="252" fill="#ecfff4" font-family="Georgia,serif" font-size="26">Movement · Presence</text></g>
-<g transform="translate(811 7)"><rect width="382" height="276" rx="16" fill="#081d2b" stroke="#8bdafa" stroke-opacity=".5"/><text x="24" y="39" fill="#8bdafa" font-family="monospace" font-size="14">03 / SYSTEMS LAB</text>
+<text x="24" y="252" fill="#ecfff4" font-family="Fraunces, Times New Roman, serif" font-size="26">Movement · Presence</text></g>
+<g transform="translate(811 7)"><rect width="382" height="276" rx="16" fill="#081d2b" stroke="#8bdafa" stroke-opacity=".5"/><text x="24" y="39" fill="#8bdafa" font-family="JetBrains Mono, monospace" font-size="14">03 / PLAY</text>
 <g stroke="#8bdafa" stroke-width="2" fill="none"><rect x="126" y="78" width="125" height="125" rx="19"/><rect x="153" y="105" width="71" height="71" rx="12"/><path d="M156 57V78M190 54V78M224 57V78M156 203V227M190 203V234M224 203V227M102 104H126M96 140H126M102 176H126M251 104H274M251 140H280M251 176H274"/></g><path d="M190 112L199 134L221 140L199 148L190 170L181 148L160 140L181 134Z" fill="#8bdafa" opacity=".7"/>
-<text x="24" y="252" fill="#e6f9ff" font-family="Georgia,serif" font-size="26">Code · Experiments</text></g></svg>
+<text x="24" y="252" fill="#e6f9ff" font-family="Fraunces, Times New Roman, serif" font-size="26">Code · Experiments</text></g></svg>
