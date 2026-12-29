@@ -1,6 +1,6 @@
 <p align="center">
 <a href="https://gracianb.github.io/GracianB/">
-  <img src="./docs/profile-showcase.svg" alt="Gracián Baena — Personal Atlas: Professional systems, mindful practice and creative technology" width="100%">
+  <img src="./docs/profile-showcase.svg?v=hub-fonts-worlds-20261229" alt="Gracián Baena — Personal Atlas: Professional systems, mindful practice and creative technology" width="100%">
 </a>
 </p>
 
@@ -14,7 +14,7 @@
 
 <p align="center">
 <a href="https://gracianb.github.io/GracianB/"><img src="https://img.shields.io/badge/ENTER_THE_PERSONAL_ATLAS-0A1720?style=for-the-badge&logo=githubpages&logoColor=8BDADA" alt="Enter personal atlas"></a>
-<a href="https://gracianb.github.io/professional-deck/"><img src="https://img.shields.io/badge/PROFESSIONAL_DECK-E8EEF2?style=for-the-badge&logo=readme&logoColor=0A1720" alt="Professional deck"></a>
+<a href="https://gracianb.github.io/professional-deck/"><img src="https://img.shields.io/badge/EXPERIENCIA-E8EEF2?style=for-the-badge&logo=readme&logoColor=0A1720" alt="EXPERIENCIA"></a>
 <a href="https://www.linkedin.com/in/gracianbaena/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 
 <br>
@@ -30,9 +30,9 @@ I help SaaS teams improve customer adoption, retention and operational efficienc
 
 | Looking for… | Start with | Evidence |
 | --- | --- | --- |
-| **A senior CS / Customer Operations profile** | [Professional Deck](https://gracianb.github.io/professional-deck/) | [Bodytone Support OS](https://gracianb.github.io/professional-deck/proyecto-bodytone.html) · [CV and applications](https://gracianb.github.io/GracianB/apply.html?track=professional&focus=customer-success) |
+| **A senior CS / Customer Operations profile** | [EXPERIENCIA](https://gracianb.github.io/professional-deck/) | [Bodytone Support OS](https://gracianb.github.io/professional-deck/proyecto-bodytone.html) · [CV and applications](https://gracianb.github.io/GracianB/apply.html?track=professional&focus=customer-success) |
 | **A practical RevOps / systems partner** | [RevOps Studio](https://gracianb.github.io/revops-studio/) | [Customer Health Intelligence](https://gracianb.github.io/customer-health-intelligence/) · [sample-data demo](https://gracianb.github.io/revops-studio/demo.html) |
-| **A technical collaborator** | [Systems Lab](https://gracianb.github.io/systems-lab/) | [Project OHANA](https://gracianb.github.io/project-ohana/) · [VØRTICE](https://vortex-gilt-xi.vercel.app/) |
+| **A technical collaborator** | [PLAY](https://gracianb.github.io/systems-lab/) | [Project OHANA](https://gracianb.github.io/project-ohana/) · [VØRTICE](https://vortex-gilt-xi.vercel.app/) |
 
 **Available for:** senior Customer Success, Customer Operations, RevOps and adjacent data/automation roles; selected independent systems work. [Contact me](mailto:gracianbaenagonzalez@gmail.com) or [book a conversation](https://calendar.app.google/n99psBFktwYyoAWi9).
 
@@ -86,14 +86,14 @@ MEASURE · LEARN · IMPROVE
 ## One curiosity. Three worlds.
 
 <a href="https://gracianb.github.io/GracianB/#universes">
-  <img src="./docs/three-worlds.svg" width="100%" alt="The Professional, Yoga Instructor and Systems Lab universes">
+  <img src="./docs/three-worlds.svg?v=hub-fonts-worlds-20261229" width="100%" alt="The EXPERIENCIA, PASIÓN and PLAY universes">
 </a>
 
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
 
-### 01 · Professional
+### 01 · EXPERIENCIA
 
 **PEOPLE → PROCESS → OPERATIONS**
 
@@ -104,7 +104,7 @@ Customer Success, Customer Operations, RevOps, data and applied technology—con
 </td>
 <td width="33%" valign="top" align="center">
 
-### 02 · Yoga
+### 02 · PASIÓN
 
 **PRESENCE → MOVEMENT → TEACHING**
 
@@ -115,7 +115,7 @@ Breath, mindful movement and adaptable practice, shaped around the people in the
 </td>
 <td width="33%" valign="top" align="center">
 
-### 03 · Systems Lab
+### 03 · PLAY
 
 **CURIOSITY → CODE → EXPERIENCES**
 
@@ -135,7 +135,7 @@ Interactive software, decision systems, creative computing and experiments made 
 <tr>
 <td width="50%" valign="top">
 
-### <a href="https://gracianb.github.io/professional-deck/">Professional Deck</a>
+### <a href="https://gracianb.github.io/professional-deck/">EXPERIENCIA</a>
 
 A complete interactive portfolio covering experience, principles, public cases and the decisions behind the work.
 
@@ -170,13 +170,13 @@ A transparent sample-data demonstration of validation, decision rules, scenario 
 </td>
 <td width="50%" valign="top">
 
-### <a href="https://gracianb.github.io/systems-lab/">Systems Lab</a>
+### <a href="https://gracianb.github.io/systems-lab/">PLAY</a>
 
 A showroom of interactive worlds, local/private AI concepts, operational demos and creative software experiments.
 
 **Principle:** Public work, demos and private experiments remain clearly separated.
 
-<a href="https://gracianb.github.io/systems-lab/"><strong>Enter Systems Lab ↗</strong></a>
+<a href="https://gracianb.github.io/systems-lab/"><strong>Enter PLAY ↗</strong></a>
 
 </td>
 </tr>
@@ -192,7 +192,7 @@ A showroom of interactive worlds, local/private AI concepts, operational demos a
 | --- | --- | --- |
 | **Project OHANA** | Browser-based worlds, real-time interaction and simulation systems | [Live project ↗](https://gracianb.github.io/project-ohana/) |
 | **VØRTICE** | Generative WebGL, responsive interaction and audiovisual expression | [Launch instrument ↗](https://vortex-gilt-xi.vercel.app/) |
-| **AIGORITMO** | Character-based local/private AI experiences and interface design | [See in Systems Lab ↗](https://gracianb.github.io/systems-lab/#aigoritmo) |
+| **AIGORITMO** | Character-based local/private AI experiences and interface design | [See in PLAY ↗](https://gracianb.github.io/systems-lab/#aigoritmo) |
 | **Yoga portfolio** | Accessible, bilingual teaching and practice-led communication | [Visit portfolio ↗](https://gracianb.github.io/yoga-instructor/) |
 
 ---
