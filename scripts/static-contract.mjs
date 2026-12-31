@@ -74,7 +74,7 @@ assert.match(html,/class="about-experience"/);
 assert.doesNotMatch(html,/class="facts-strip"|class="method-flow"/,"Professional dossier clutter returned");
 for(const cl of ["observatory-details","cv-library-details"])
   assert.ok(html.includes('class="'+cl+'"'),"Expandable archive missing "+cl);
-assert.equal((html.match(/class="evidence-card evidence-/g)||[]).length,5);
+assert.equal((html.match(/class="evidence-card evidence-/g)||[]).length,6);
 assert.equal((html.match(/class="document-group document-group-/g)||[]).length,3);
 assert.match(html,/data-application-link/);
 assert.match(html,/styles\.css\?v=hub-fonts-worlds-20261229/,"Latest shared CSS must bypass old cache");

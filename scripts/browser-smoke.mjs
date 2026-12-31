@@ -302,7 +302,7 @@ async function inspect(browser,width,lang="es",theme="dark",motion="reduce"){
     await page.screenshot({path:artifacts+"/constellation-desktop-viewport.png",fullPage:false});
     await page.screenshot({path:artifacts+"/constellation-desktop.png",fullPage:true});
     await page.locator(".observatory-details summary").click();
-    assert.equal(await page.locator(".evidence-card:visible").count(),5);
+    assert.equal(await page.locator(".evidence-card:visible").count(),6);
     await page.locator(".cv-library-details summary").click();
     assert.equal(await page.locator(".document-group:visible").count(),3);
     assert.equal(await page.locator('.cv-library-details a[href$=".pdf"]').count(),12);
