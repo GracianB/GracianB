@@ -191,6 +191,7 @@ A showroom of interactive worlds, local/private AI concepts, operational demos a
 | Experience | What it demonstrates | Explore |
 | --- | --- | --- |
 | **Project OHANA** | Browser-based worlds, real-time interaction and simulation systems | [Live project ↗](https://gracianb.github.io/project-ohana/) |
+| **Project OHANA Multiplayer** | Co-op edition: synchronized combat, abilities and a five-stage campaign | [Play co-op ↗](https://gracianb.github.io/project-ohana-multiplayer/) |
 | **VØRTICE** | Generative WebGL, responsive interaction and audiovisual expression | [Launch instrument ↗](https://vortex-gilt-xi.vercel.app/) |
 | **AIGORITMO** | Character-based local/private AI experiences and interface design | [See in PLAY ↗](https://gracianb.github.io/systems-lab/#aigoritmo) |
 | **Yoga portfolio** | Accessible, bilingual teaching and practice-led communication | [Visit portfolio ↗](https://gracianb.github.io/yoga-instructor/) |

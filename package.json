@@ -1,0 +1,13 @@
+{
+  "name": "gracianb-hub",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Hub personal de Gracián Baena (GitHub Pages). Sin dependencias de runtime; los scripts de calidad usan Node >= 20.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node scripts/static-contract.mjs && node scripts/portfolio-links.mjs --static && node scripts/ecosystem-health.mjs --static && node scripts/cabin-documents-check.mjs && node scripts/applications-b6.mjs --static && node scripts/sitemap-b6.mjs && node scripts/editorial-previews-static.mjs",
+    "test:live": "node scripts/live-contract.mjs && node scripts/portfolio-links.mjs && node scripts/live-cv-pdfs.mjs"
+  }
+}
