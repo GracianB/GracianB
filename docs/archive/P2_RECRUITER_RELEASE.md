@@ -1,3 +1,5 @@
+> **Histórico archivado el 31 de diciembre de 2026** durante la limpieza del repo central. Describe el estado en su fecha; no es la fuente vigente.
+
 # P2 · Recruiter evidence routes
 
 **Date:** 18 October 2026

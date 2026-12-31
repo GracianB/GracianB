@@ -1,3 +1,5 @@
+> **Histórico archivado el 31 de diciembre de 2026** durante la limpieza del repo central. Describe el estado en su fecha; no es la fuente vigente.
+
 # P3 · One-minute candidate brief
 
 **18 October 2026.** P1 (seven phases) and P2 (three recruiter-evidence deliverables) are closed. This release changes only the application desk in the public `GracianB/GracianB` repo.

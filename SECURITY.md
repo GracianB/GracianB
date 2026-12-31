@@ -1,7 +1,7 @@
 # Security Policy
 
 ## Supported version
-The published V1 on the `main` branch is the supported version. Old branches, proof-of-concept code and linked external projects are not included in this policy.
+The version published from the `main` branch is the supported version. Old branches, proof-of-concept code and linked external projects are not included in this policy.
 
 ## Report privately
 For a potential vulnerability, use GitHub's **Report a vulnerability** feature under the repository Security tab if enabled. Otherwise contact the repository owner privately using the contact information published on the portfolio or GitHub profile. Do not disclose live vulnerabilities or personal data in public issues.

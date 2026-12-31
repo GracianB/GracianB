@@ -1,3 +1,5 @@
+> **Histórico archivado el 31 de diciembre de 2026** durante la limpieza del repo central. Describe el estado en su fecha; no es la fuente vigente.
+
 # GraciánB V8.0.0 · Final Three-World Hub Certificate
 
 **Repository:** `GracianB/GracianB`  

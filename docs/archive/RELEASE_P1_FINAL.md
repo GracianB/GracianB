@@ -1,3 +1,5 @@
+> **Histórico archivado el 31 de diciembre de 2026** durante la limpieza del repo central. Describe el estado en su fecha; no es la fuente vigente.
+
 # GracianB · P1 final / 18 October 2026
 
 **Scope:** the central GracianB portfolio and its in-repository application desk. Exactly **seven P1 milestones**. **No eighth P1 milestone is planned.**
