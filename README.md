@@ -28,6 +28,8 @@
 
 I help SaaS teams improve customer adoption, retention and operational efficiency by combining Customer Success experience with data, automation and applied AI.
 
+> **En español:** ayudo a equipos SaaS a mejorar adopción, retención y eficiencia operativa combinando experiencia en Customer Success con datos, automatización e IA aplicada. Empieza por [EXPERIENCIA](https://gracianb.github.io/professional-deck/) o revisa el [caso Bodytone](https://gracianb.github.io/professional-deck/proyecto-bodytone.html).
+
 | Looking for… | Start with | Evidence |
 | --- | --- | --- |
 | **A senior CS / Customer Operations profile** | [EXPERIENCIA](https://gracianb.github.io/professional-deck/) | [Bodytone Support OS](https://gracianb.github.io/professional-deck/proyecto-bodytone.html) · [CV and applications](https://gracianb.github.io/GracianB/apply.html?track=professional&focus=customer-success) |
@@ -41,6 +43,8 @@ I help SaaS teams improve customer adoption, retention and operational efficienc
 ## The professional signal
 
 > A 16+ year career across customer-facing roles, team leadership and operations—now focused on the space where **people, process, data and technology** meet.
+
+At Bodytone (2025–2026), I worked across Customer Success, support and data — service operations, support knowledge, workflows, routing and team enablement (see the [Bodytone Support OS case](https://gracianb.github.io/professional-deck/proyecto-bodytone.html)).
 
 At Minderest (2021–2024), I managed up to **80 international B2B SaaS accounts** and helped build customer success, support and operational practices. Today, my work connects relationship management with process design, knowledge architecture, reporting, automation and practical collaboration with technical teams.
 
