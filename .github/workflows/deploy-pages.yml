@@ -1,7 +1,11 @@
 name: Deploy GracianB to GitHub Pages
 
+# Deploy only after the quality workflow succeeds on main, so a red
+# site-check can never publish. Manual dispatch remains as an escape hatch.
 on:
-  push:
+  workflow_run:
+    workflows: ["GracianB Final Quality"]
+    types: [completed]
     branches: [main]
   workflow_dispatch:
 
@@ -17,27 +21,39 @@ concurrency:
 jobs:
   publish:
     name: Publish portfolio to GitHub Pages
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
-      - name: Checkout main
-        uses: actions/checkout@v4
-      - name: Verify production assets
+      - name: Checkout the verified commit
+        uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.workflow_run.head_sha || 'main' }}
+      - name: Stage only the public subset
         run: |
-          test -f index.html
-          test -f constellation-v3.css
-          grep -q 'constellation-v3.css' index.html
-          grep -q 'data-cosmic-world="professional"' index.html
-          grep -q 'data-cosmic-world="yoga"' index.html
-          grep -q 'data-cosmic-world="lab"' index.html
+          mkdir -p _site
+          cp -- *.html *.css *.js *.pdf og-cover.png favicon.svg \
+            site.webmanifest robots.txt sitemap.xml .nojekyll _site/
+          test -f _site/index.html
+          test -f _site/constellation-v3.css
+          grep -q 'constellation-v3.css' _site/index.html
+          grep -q 'data-cosmic-world="professional"' _site/index.html
+          grep -q 'data-cosmic-world="yoga"' _site/index.html
+          grep -q 'data-cosmic-world="lab"' _site/index.html
+          test ! -e _site/scripts
+          test ! -e _site/docs
+          test ! -e _site/aga-vista-previa
+          test ! -e _site/maria-romera-vista-previa
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload portfolio
         uses: actions/upload-pages-artifact@v3
         with:
-          path: .
+          path: _site
       - name: Deploy portfolio
         id: deployment
         uses: actions/deploy-pages@v4

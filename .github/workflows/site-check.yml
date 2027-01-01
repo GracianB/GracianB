@@ -39,10 +39,8 @@ jobs:
           node --check apply.js
           node --check scripts/applications-b6.mjs
           node --check scripts/sitemap-b6.mjs
-      - name: Source-backed editorials and private CV exclusion
+      - name: Third-party previews stay out of the public hub
         run: |
-          node --check aga-vista-previa/editorial.js
-          node --check maria-romera-vista-previa/editorial.js
           node --check scripts/editorial-previews-static.mjs
           node --check scripts/editorial-previews-e2e.mjs
           node scripts/editorial-previews-static.mjs
@@ -73,7 +71,7 @@ jobs:
         run: npm install --no-save playwright@1.56.1
       - name: Install Chromium
         run: npx playwright install chromium
-      - name: Editorial portfolios · Aga EN PL ES and Maria ES EN
+      - name: Third-party preview absence guard
         run: node scripts/editorial-previews-e2e.mjs
       - name: Desktop + mobile + reduced motion
         run: node scripts/browser-smoke.mjs
